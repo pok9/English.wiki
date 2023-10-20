@@ -1,7 +1,7 @@
 # ป.4
 ## 1.Grammer
-
-### This/That - พูดถึงสิ่งๆเดียว
+### This, That, Theese, Those
+This/That - พูดถึงสิ่งๆเดียว
 
 This(นี่) - สิ่งที่อยู่ใกล้ -> เช่น `This` is a yello notebook.    
 That(นั่น) - สิ่งที่อยู่ไกล -> เช่น `That` is a yellow notebook.      
