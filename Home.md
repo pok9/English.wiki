@@ -35,4 +35,19 @@
 `ถาม:` Are `those` flowers ?    
 `ตอบ:` `(ใช่)` Yes, they are. - `(ไม่ใช่)` `1.1.` No, they are not. `1.2.` `Those` are leaves.
 
+#### 3. this / that / these / those (รูปปฏิเสธ)    
+
+`ประโยคปฎิเสธ`
+
+`This` is not = นี่ไม่ใช่...   -> เช่น `This` is not my school bag. - [`This` is not a chocolate ice cream. `This` is a strawberry ice cream.]     
+`That` is not = นั้นไม่ใช่...  -> เช่น `That` is not my school bag.    
+ใช้กริยาเป็น `is` เพราะพูดถึงสิ่งๆเดียว    
+
+`These` are not = เหล่านี้ไม่ใช่...   -> เช่น `These` are not my paint brushes.   
+`Those` are not = เหล่านั้นไม่ใช่...  -> เช่น `Those` are not my paint brushes. - [`Those` are not blue flowers. `Those` are purple flowers.]   
+ใช้กริยาเป็น `are` เพราะพูดถึงสิ่งของหลายสิ่ง   
+
+
+
+
 
