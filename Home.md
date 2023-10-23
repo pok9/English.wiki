@@ -47,6 +47,40 @@
 `Those` are not = เหล่านั้นไม่ใช่...  -> เช่น `Those` are not my paint brushes. - [`Those` are not blue flowers. `Those` are purple flowers.]   
 ใช้กริยาเป็น `are` เพราะพูดถึงสิ่งของหลายสิ่ง   
 
+#### 4. this / that / these / those (ประโยคคำถาม)   
+
+`This`   
+`ถาม:` Is `this` a globe?  // เอา v.to be ขึ้นก่อน ใช้ `is` เพราะ `this` หมายถึงสิ่งๆเดียวที่อยู่ใกล้   
+`ตอบ:` Yes, it is.   // ใช้ `is` ถามก็ใช้ `is` ตอบ ที่ใช้ `it`เพราะ `a globe` เป็นเอกพจน์    
+
+`That`   
+`ถาม:` Is `that` your skateboard?   
+`ตอบ:` No, it isn't.   
+
+`These`
+`ถาม:` Are `these` your headphones?   
+`ตอบ:` No, they aren't.   
+
+`Those`   
+`ถาม:` Are those the cookies you baked?   
+`ตอบ:` Yes they are.   
+
+`เอกพจน์`   
+`ถาม` `ใกล้` Is `this` + n เอกพจน์ ? // นี้คือ...หรือไม่    เช่น `Q:` Is `this` your bicycle?   
+`ถาม` `ไกล` Is `that` + n เอกพจน์ ? // นั่นคือ...หรือไม่   เช่น `Q:` Is `that` your bicycle?   
+`ตอบ` `ใกล้,ไกล` `ใช่:` Yes, it is. `ไม่ใช่:` No, it is not.(it isn't)   
+
+`พหูพจน์`   
+`ถาม` `ใกล้` Are `these` + n พหูพจน์ ? // เหล่านี้คือ...หรือไม่   เช่น `Q:` Are `these` your shoes?   
+`ถาม` `ไกล` Are `those` + n พหูพจน์ ? // เหล่านั่นคือ...หรือไม่  เช่น `Q:` Are `those` your shoes?     
+`ตอบ` `ใกล้,ไกล` `ใช่:` Yes, they are. `ไม่ใช่:` No, they are not.(they aren't)   
+
+
+
+   
+
+
+
 
 
 
