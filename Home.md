@@ -27,9 +27,9 @@
 
 `ประโยคคำถาม`
 
-`These`    
+`These`      
 `ถาม:` What are `these` ?    
-`ตอบ:` `These` are coloured pencils.
+`ตอบ:` `These` are coloured pencils.   
 
 `Those`   
 `ถาม:` Are `those` flowers ?    
@@ -57,12 +57,12 @@
 `ถาม:` Is `that` your skateboard?   
 `ตอบ:` No, it isn't.   
 
-`These`
+`These`   
 `ถาม:` Are `these` your headphones?   
 `ตอบ:` No, they aren't.   
 
 `Those`   
-`ถาม:` Are those the cookies you baked?   
+`ถาม:` Are `those` the cookies you baked?   
 `ตอบ:` Yes they are.   
 
 `เอกพจน์`   
