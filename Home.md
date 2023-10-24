@@ -114,8 +114,9 @@ Articles : A / An - คำนามที่ไม่เฉพาะเจาะ
 Where are `the` glasses? // แว่นตา `(อันนั้น)` อยู่ไหน   
 Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` มาให้ฉันหน่อย   
 
+#### 5. Practice: Articles   
 
-
+[04ENG_A  An  The_StartDee_v2-1-a._WAWVsSGwQN.pdf](https://github.com/pok9/English/files/13114843/04ENG_A.An.The_StartDee_v2-1-a._WAWVsSGwQN.pdf)
 
    
 
