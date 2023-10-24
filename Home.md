@@ -78,6 +78,10 @@
 #### 5. Practice: This, That, These, Those   
 [this, that, these, those_StartDee_v1-1-a_aUi7w7Gzjm.pdf](https://github.com/pok9/English/files/13100091/this.that.these.those_StartDee_v1-1-a_aUi7w7Gzjm.pdf)
 
+![79625_0](https://github.com/pok9/English/assets/47868032/925a4147-0e34-43cf-bd06-af491c78becd)
+![79626_0](https://github.com/pok9/English/assets/47868032/52185db6-49c3-409b-ab5d-e13302a204c0)
+![79627_0](https://github.com/pok9/English/assets/47868032/d36311d6-1b1b-479e-9eac-9d435ab99680)
+
 ### **2. A / An / The**
 #### 1. a / an
 
@@ -98,11 +102,11 @@ Articles : A / An - คำนามที่ไม่เฉพาะเจาะ
 `The` สามารถใช้กับคำนามได้ทุกชนิดแต่ต้องเป็นคำนามที่เฉพาะเจาะจง
 
 `A / An` + คำนามที่ไม่เฉพาะเจาะจง, คำนามนับได้เอกพจน์   
-`The` + คำนามที่เฉพาะเจาะจง   
-`The` + นามนับได้เอกพจน์(1สิ่ง) เช่น `The`airplane(เครื่องบิน 1 ลำ)   
-`The` + นามนับได้พหูพจน์(2 สิ่งขึ้นไป) เช่น `The`baskets(ตะกร้าหลายใบ)   
-`The` + นามนับไม่ได้ เช่น `The`yogurt(โยเกิร์ต)   
-`The` + สิ่งเดียวในโลก เช่น `The`sun,`The`moon,`The`Earth
+`The` ใช้กับคำนามที่เฉพาะเจาะจง   
+`1.` `The` + นามนับได้เอกพจน์(1สิ่ง) เช่น `The`airplane(เครื่องบิน 1 ลำ)   
+`2.` `The` + นามนับได้พหูพจน์(2 สิ่งขึ้นไป) เช่น `The`baskets(ตะกร้าหลายใบ)   
+`3.` `The` + นามนับไม่ได้ เช่น `The`yogurt(โยเกิร์ต)   
+`4.` `The` + สิ่งเดียวในโลก เช่น `The`sun,`The`moon,`The`Earth
 
 `การออกเสียง The`
 
@@ -117,6 +121,11 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 #### 5. Practice: Articles   
 
 [04ENG_A  An  The_StartDee_v2-1-a._WAWVsSGwQN.pdf](https://github.com/pok9/English/files/13114843/04ENG_A.An.The_StartDee_v2-1-a._WAWVsSGwQN.pdf)
+
+![80145_0](https://github.com/pok9/English/assets/47868032/b937a6e5-4538-4aaf-85a7-6ac00a9b9cdb)
+![80144_0](https://github.com/pok9/English/assets/47868032/d2cc858c-320c-45d6-bc08-95e6a34d2669)
+
+
 
    
 
