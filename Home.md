@@ -75,7 +75,8 @@
 `ถาม` `ไกล` Are `those` + n พหูพจน์ ? // เหล่านั่นคือ...หรือไม่  เช่น `Q:` Are `those` your shoes?     
 `ตอบ` `ใกล้,ไกล` `ใช่:` Yes, they are. `ไม่ใช่:` No, they are not.(they aren't)   
 
-
+#### 5. Practice: This, That, These, Those   
+[this, that, these, those_StartDee_v1-1-a_aUi7w7Gzjm.pdf](https://github.com/pok9/English/files/13100091/this.that.these.those_StartDee_v1-1-a_aUi7w7Gzjm.pdf)
 
    
 
