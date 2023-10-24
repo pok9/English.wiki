@@ -78,8 +78,22 @@
 #### 5. Practice: This, That, These, Those   
 [this, that, these, those_StartDee_v1-1-a_aUi7w7Gzjm.pdf](https://github.com/pok9/English/files/13100091/this.that.these.those_StartDee_v1-1-a_aUi7w7Gzjm.pdf)
 
-## 2. A / An / The
-### **1. a / an**   
+### **2. A / An / The**
+#### 1. a / an
+
+`Articles` - คำที่ใช้นำหน้าคำนาม   
+
+Articles : A / An - คำนามนับได้เอกพจน์(1สิ่ง) เช่น `One school => a school`, `One broom => a broom`, `One umbrella => an umbrella`, `One angel => an angel`
+
+Articles : A / An - คำนามที่ไม่เฉพาะเจาะจง เช่น I want `an orange` and `a banana`. // จะเป็นส้มและกล้วยอะไรก็ได้ไม่ได้เจาะจงว่าจะเป็นส้มที่อยู่ตรงนั้นเท่านั้นหรือไม่ได้เจาะจงว่าต้องเป็นกล้วยลูกที่ 3 จากทางขวาอะไรแบบนี้ `จะเอาส้มหรือกล้วยลูกไหนมาก็ได้` 
+
+`A` -> จะใช้ขึ้นต้นด้วยเสียงพยัญชนะ เช่น A `b`anana, A `c`omputer, A `g`lass   
+`An` -> จะใช้ขึ้นต้นด้วยเสียงสระ(a,e,i,o,u) เช่น An `o`range, An `e`gg, An `a`pple //`เคล็ดลับ:`เสียงสระภาษาอังกฤษจะขึ้นต้นด้วย `อ.อ่าง`   
+
+`ระวัง`คำบางคำขึ้นต้นด้วย `"สระ"` แต่`ออกเสียงพยัญชนะ` เช่น `u`niform(ยู'นะฟอร์ม) เสียง ย.ยักษ์ -> `a uniform`      
+`ระวัง`คำบางคำขึ้นต้นด้วย `"พยัญชนะ"` แต่`ออกเสียงสระ` เช่น `h`our(เอา'เออะ) เสียง อ.อ่าง -> `an hour`   
+
+
 
    
 
