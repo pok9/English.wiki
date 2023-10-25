@@ -118,12 +118,28 @@ Articles : A / An - คำนามที่ไม่เฉพาะเจาะ
 Where are `the` glasses? // แว่นตา `(อันนั้น)` อยู่ไหน   
 Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` มาให้ฉันหน่อย   
 
-#### 5. Practice: Articles   
+#### 3. Practice: Articles   
 
 [04ENG_A  An  The_StartDee_v2-1-a._WAWVsSGwQN.pdf](https://github.com/pok9/English/files/13114843/04ENG_A.An.The_StartDee_v2-1-a._WAWVsSGwQN.pdf)
 
 ![80145_0](https://github.com/pok9/English/assets/47868032/b937a6e5-4538-4aaf-85a7-6ac00a9b9cdb)
 ![80144_0](https://github.com/pok9/English/assets/47868032/d2cc858c-320c-45d6-bc08-95e6a34d2669)
+
+### **3. Nouns (คำนาม)**   
+#### 1. นามนับได้ (countable nouns)   
+
+`Cooutable Nouns (คำนามนับได้)` - คือ คำนามที่สามารถระบุจำนวนได้ เช่น `A pencil`,`An orange`,`Umbrellas`,`Boys`   
+`Cooutable Nouns (คำนามนับได้)` แบ่งได้ 2 ประเภท  
+
+`ประเภทที่` `1. Singular Nouns(คำนามเอกพจน์)` - คำนามที่มีจำนวนเพียง 1สิ่ง - มี A/An นำหน้าคำนามเอกพจน์ เช่น `A bicycle`,`A rabbit`,`An octopus`,`An apple`   
+`Ex:` There is `a rabbit` in this house. //ในบ้านหลังนี้มีกระต่ายอยู่ `1ตัว`  
+
+`ประเภทที่` `2. Plural Nouns(คำนามพหูพจน์)` - คำนามที่มีจำนวนมากกว่า 1สิ่งขึ้นไป - วิธีทำให้คำนามเป็นพหูพจน์ คือ เติม-sต่อท้ายคำนาม เช่น `Bicycles`,`Rabbits`,`Apples`   
+`Ex:` My sister is eating `apples`. //  พี่สาวของฉันกำลังกิน`แอปเปิ้ลหลายผล`   
+
+ 
+
+
 
 
 
