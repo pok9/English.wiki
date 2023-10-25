@@ -172,13 +172,13 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 #### 3. isn't, am not, are not  
 
 ใช้ `am` กับประธาน `I` เสมอ      
-`ประโยคปฏิเสธ:` `I am not` หรือ `I'm not`  
 `รูปย่อ:` `I am not` หรือ `I'm not`  
+`ประโยคปฏิเสธ:` `I am not` หรือ `I'm not`  
 `ตัวอย่างประโยค:` `I am a student.` เป็น `I am not a student.`
 
 ใช้ `is` กับประธาน `เอกพจน์`  
-`ประโยคปฏิเสธ:` `He is not`, `She is not`, `It is not`, `The book is not`,`Bob is not`   
 `รูปย่อ:` `is not` หรือ `isn't`   
+`ประโยคปฏิเสธ:` `He is not`, `She is not`, `It is not`, `The book is not`,`Bob is not`   
 `ตัวอย่างประโยค:` `It is a spider.` เป็น `It is not a spider.`   
 
 ใช้ `are` กับประธาน `พหูพจน์`   
