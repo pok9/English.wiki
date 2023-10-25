@@ -167,6 +167,10 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 เช่น `You are ... ย่อเป็น You're`, `We are ... ย่อเป็น We're`, `They are ... ย่อเป็น They're`,`You and I are...`,`The girls are...`,`The pens are ...`  
 `ตัวอย่างประโยค` `You are a student`,`They are in the classrome.`,`The birds are in the cage.`
 
+#### 2. is, am, are (practice)   
+
+
+
 
 
 
