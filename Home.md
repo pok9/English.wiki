@@ -159,15 +159,34 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 เช่น `I am ... ย่อเป็น I'm ...`    
 `ตัวอย่างประโยค` `I am happy.`, `I'm a teacher.`,`I am 10 years old.`     
 
-ใช้ `is` กับประธาน `He` `She` `It` `เอกพจน์`    
+ใช้ `is` กับประธาน `He` `She` `It` `เอกพจน์ที่คำนามนับได้และนับไม่ได้`    
 เช่น `He is ... ย่อเป็น He's`, `She is ... ย่อเป็น She's`, `It is ... ย่อเป็น It's`,`The boy is ...`,`The pen is ...`,`Bob is ...`   
 `ตัวอย่างประโยค` `She is from Thailand.`,`He is my cousin.`,`The book is on the table.`       
 
-ใช้ `are` กับประธาน `You` `We` `They` `พหูพจน์`        
+ใช้ `are` กับประธาน `You` `We` `They` `พหูพจน์ที่คำนามนับได้`        
 เช่น `You are ... ย่อเป็น You're`, `We are ... ย่อเป็น We're`, `They are ... ย่อเป็น They're`,`You and I are...`,`The girls are...`,`The pens are ...`  
 `ตัวอย่างประโยค` `You are a student`,`They are in the classrome.`,`The birds are in the cage.`
 
 #### 2. is, am, are (practice)   
+----   
+#### 3. isn't, am not, are not  
+
+ใช้ `am` กับประธาน `I` เสมอ      
+`ประโยคปฏิเสธ:` `I am not` หรือ `I'm not`  
+`รูปย่อ:` `I am not` หรือ `I'm not`  
+`ตัวอย่างประโยค:` `I am a student.` เป็น `I am not a student.`
+
+ใช้ `is` กับประธาน `เอกพจน์`  
+`ประโยคปฏิเสธ:` `He is not`, `She is not`, `It is not`, `The book is not`,`Bob is not`   
+`รูปย่อ:` `is not` หรือ `isn't`   
+`ตัวอย่างประโยค:` `It is a spider.` เป็น `It is not a spider.`   
+
+ใช้ `are` กับประธาน `พหูพจน์`   
+`รูปย่อ:` `are not` หรือ `aren't`    
+`ประโยคปฏิเสธ:` `You are not`, `We are not`, `They are not`, `The boys are not`   
+`ตัวอย่างประโยค:` `They are outside.` เป็น `They are not outside.`   
+
+
 
 
 
