@@ -186,6 +186,9 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 `ประโยคปฏิเสธ:` `You are not`, `We are not`, `They are not`, `The boys are not`   
 `ตัวอย่างประโยค:` `They are outside.` เป็น `They are not outside.`   
 
+#### 4. isn't, am not, are not (practice)   
+----   
+
 
 
 
