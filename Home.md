@@ -159,11 +159,11 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 เช่น `I am ... ย่อเป็น I'm ...`    
 `ตัวอย่างประโยค` `I am happy.`, `I'm a teacher.`,`I am 10 years old.`     
 
-ใช้ `is` กับประธาน `เอกพจน์`    
+ใช้ `is` กับประธาน `He` `She` `It` `เอกพจน์`    
 เช่น `He is ... ย่อเป็น He's`, `She is ... ย่อเป็น She's`, `It is ... ย่อเป็น It's`,`The boy is ...`,`The pen is ...`,`Bob is ...`   
 `ตัวอย่างประโยค` `She is from Thailand.`,`He is my cousin.`,`The book is on the table.`       
 
-ใช้ `are` กับประธาน `พหูพจน์`   
+ใช้ `are` กับประธาน `You` `We` `They` `พหูพจน์`        
 เช่น `You are ... ย่อเป็น You're`, `We are ... ย่อเป็น We're`, `They are ... ย่อเป็น They're`,`You and I are...`,`The girls are...`,`The pens are ...`  
 `ตัวอย่างประโยค` `You are a student`,`They are in the classrome.`,`The birds are in the cage.`
 
