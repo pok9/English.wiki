@@ -143,11 +143,29 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 `Uncountable Nouns (คำนามนับไม่ได้)` - อยู่ในสภาพของเหลว แก๊ส หรือ อากาศ เช่น `Water`,`Milk`,`Juice`,`Soup`,`Coffee`,`Oil`,`Air`,`Gas`   
 `Uncountable Nouns (คำนามนับไม่ได้)` - มีจำนวนมากเกิน ไม่สามารถนับจำนวนได้ เช่น `Sugar`,`Salt`,`Sand`,`Rice`,`Powder(แป้ง)`,`Flour(แป้งทำอาหาร)`   
 
+#### 3. Practice: Nouns
 
+[04ENG_Nouns (คำนาม)_StartDee_v1-1-a_omrMVcvqnd.pdf](https://github.com/pok9/English/files/13164749/04ENG_Nouns._StartDee_v1-1-a_omrMVcvqnd.pdf)
 
+![80277_0](https://github.com/pok9/English/assets/47868032/9ab0c049-fc2e-4b8e-aea6-c42785c665b1)
+![80276_0](https://github.com/pok9/English/assets/47868032/d599924f-6c9d-45ec-8ee2-a534a4dd8319)
 
+### **4. Verb to be**
+#### 1. is, am, are
 
-   
+`VERB TO BE` - ใช้พูดถึงสภาพที่เป็นอยู่จริงในปัจจุบัน - `is` `am` `are`    
+
+ใช้ `am` กับประธาน `I` เสมอ    
+เช่น `I am ... ย่อเป็น I'm ...`    
+`ตัวอย่างประโยค` `I am happy.`, `I'm a teacher.`,`I am 10 years old.`     
+
+ใช้ `is` กับประธาน `เอกพจน์`    
+เช่น `He is ... ย่อเป็น He's`, `She is ... ย่อเป็น She's`, `It is ... ย่อเป็น It's`,`The boy is ...`,`The pen is ...`,`Bob is ...`   
+`ตัวอย่างประโยค` `She is from Thailand.`,`He is my cousin.`,`The book is on the table.`       
+
+ใช้ `are` กับประธาน `พหูพจน์`   
+เช่น `You are ... ย่อเป็น You're`, `We are ... ย่อเป็น We're`, `They are ... ย่อเป็น They're`,`You and I are...`,`The girls are...`,`The pens are ...`  
+`ตัวอย่างประโยค` `You are a student`,`They are in the classrome.`,`The birds are in the cage.`
 
 
 
