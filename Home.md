@@ -187,8 +187,23 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 `ตัวอย่างประโยค:` `They are outside.` เป็น `They are not outside.`   
 
 #### 4. isn't, am not, are not (practice)   
-----   
+----  
 
+#### 5. Is, Are, Am... ?
+
+VERB TO BE ในรูปประโยคคำถาม- is,am,are อยู่หน้าประโยค -> `Is ... ?`, `Am ... ?`, `Are ... ?`
+
+ใช้ `am` กับประธาน `I` เสมอ    
+`ประโยคคำถาม:` Am I ... ?    
+`เช่น:` `I am your friend.` => `Am I your friend?`, `I am sick.` => `Am I sick?`   
+
+ใช้ `is` กับประธาน `เอกพจน์`   
+`ประโยคคำถาม:` Is ประธานเอกพจน์ ...?   
+`เช่น` `He is a good man.` => `Is he a good man?`, `My family is big.` => `Is my family big?`   
+
+ใช้ `are` กับประธาน `พหูพจน์`   
+`ประโยคคำถาม:` Are you...?, Are we...?, Are they...?, Are the girls ...?   
+`เช่น` `You are okay.` => `Are you okay?`, `They are from Canada.` => `Are they from Canada.`    
 
 
 
