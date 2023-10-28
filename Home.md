@@ -213,6 +213,19 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 
 -----
 
+### **5. has / have**   
+#### 1. has / have    
+
+`have` ใช้กับประธาน `I`, `You`, `We`, `They`, `คำนามพหูพจน์` เช่น   `1.`They `have` an English class today. `2.` I `have` breakfast.    
+`has` ใช้กับประธาน `He`, `She`, `It`, `คำนามเอกพจน์` เช่น  `1.`P'Pok `has` black hair. `2.`She `has` a fever. `3.`She `has` dinner.       
+
+#### 2. doesn't / don't have   
+`Negative Form(รูปปฏิเสธ)`
+
+do `not` have(don't) ใช้กับประธาน `I`, `You`, `We`, `They`, `คำนามพหูพจน์` เช่น  `1.` I `do not(don't)` have a dog. `2.` Leo and Teddy `do not(don't)` have blue eyes.   
+does `not` have(doesn't) ใช้กับประธาน `He`, `She`, `It`, `คำนามเอกพจน์` เช่น    `1.` He `does not(doesn't)` have a cat. `2.` Teddy `does not(doesn't)` a blue hat.   
+   
+
 
 
 
