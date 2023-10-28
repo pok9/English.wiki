@@ -226,7 +226,9 @@ do `not` have(don't) ใช้กับประธาน `I`, `You`, `We`, `The
 
 does `not` have(doesn't) ใช้กับประธาน `He`, `She`, `It`, `คำนามเอกพจน์` เช่น    `1.` He `does not(doesn't)` have a cat. `2.` Teddy `does not(doesn't)` a blue hat.   
    
+#### 3. doesn't / don't have   (practice) 
 
+----
 
 
 
