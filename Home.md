@@ -205,9 +205,13 @@ Give me `the` ball. // ส่งลูกบอล `(ลูกนั้น)` ม
 `ประโยคคำถาม:` Are you...?, Are we...?, Are they...?, Are the girls ...?   
 `เช่น` `You are okay.` => `Are you okay?`, `They are from Canada.` => `Are they from Canada.`    
 
+#### 6. Is, Are, Am... ? (practice)
 
+-----
 
+#### 7. Practice v. to be
 
+-----
 
 
 
