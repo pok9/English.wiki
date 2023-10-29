@@ -232,7 +232,30 @@ does `not` have(doesn't) ใช้กับประธาน `He`, `She`, `It`,
 
 #### 4. Do you have...?
 
+Has / Have `(Question Form)-ประโยคคำถาม`
 
+Do + I/you/we/they/ประธานหูพจน์ + `have` something`?`     
+Does + he/she/it/ประธานเอกพจน์ + `have` something`?`  
+
+```
+tip:    
+ถาม Do    
+ตอบ do       
+
+ถาม Does    
+ตอบ does    
+```
+
+
+`ถาม:` `Do` your sisters `have` any pets?  `ข้อสังเกตุ:any จะตามด้วย Plural noun(คำนามพหูพจน์),คำนามนับไม่ได้`          
+`ตอบใช่:` Yes, they `do`.            
+`ตอบไม่:` No, they `don't`.    
+
+`ถาม:` `Does` Robin `have` a dictionary?   
+`ตอบใช่:` Yes, he `does`.     
+`ตอบไม่` No, he `doesn't`.     
+
+ 
 
   
 
