@@ -230,6 +230,11 @@ does `not` have(doesn't) ใช้กับประธาน `He`, `She`, `It`,
 
 ----
 
+#### 4. Do you have...?
+
+
+
+  
 
 
 
