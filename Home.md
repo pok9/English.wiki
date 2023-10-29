@@ -234,8 +234,14 @@ does `not` have(doesn't) ใช้กับประธาน `He`, `She`, `It`,
 
 Has / Have `(Question Form)-ประโยคคำถาม`
 
-Do + I/you/we/they/ประธานหูพจน์ + `have` something`?`     
-Does + he/she/it/ประธานเอกพจน์ + `have` something`?`  
+
+`Q:` `Do` + I/you/we/they/ประธานหูพจน์ + `have` something`?`     
+`A:` Yes, ประธาน + `do`.   
+`A:` No, ประธาน + `don't`.   
+
+`Q:` `Does` + he/she/it/ประธานเอกพจน์ + `have` something`?`   
+`A:` Yes, ประธาน + `does`.   
+`A:` No, ประธาน + `doesn't`.   
 
 ```
 tip:    
