@@ -261,6 +261,16 @@ tip:
 `ตอบใช่:` Yes, he `does`.     
 `ตอบไม่` No, he `doesn't`.     
 
+#### 5. Do you have...? (practice)
+
+------- 
+
+#### 6. สำนวนที่ใช้คำว่า have
+
+
+
+#### 7. Practice: has/have
+
  
 
   
