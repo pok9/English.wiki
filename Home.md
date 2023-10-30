@@ -284,13 +284,13 @@ tip:
 3. I have questions.
 4. I have something to ask.
 
-`I'm having(กำลังทาน) ...`
+`I have ...` / `I'm having(กำลังทาน) ...`   
 
 `meals(มื้ออาหาร)` เช่น  I'm having `breakfast` now.   
 `food(อาหาร)` เช่น I'm having `fried rice` for dinner.  
 `drinks(เครื่องดื่ม)` เช่น I'm having `lemonade`.   
 
-`I'm having(กำลัง) ...`
+`I have ...` / `I'm having(กำลัง) ...`   
 
 `bath(อาบน้ำ)` เช่น I'm having a `bath`.   
 `shower(อาบน้ำ)` เช่น I'm having a `shower`.   
@@ -298,6 +298,8 @@ tip:
 
 
 #### 7. Practice: has/have
+
+-----
 
  
 
