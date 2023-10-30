@@ -284,7 +284,7 @@ tip:
 3. I have questions.
 4. I have something to ask.
 
-`I have ...` / `I'm having(กำลังทาน) ...`   
+`I have(ทาน) ...` / `I'm having(กำลังทาน) ...`   
 
 `meals(มื้ออาหาร)` เช่น  I'm having `breakfast` now.   
 `food(อาหาร)` เช่น I'm having `fried rice` for dinner.  
