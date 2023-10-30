@@ -267,6 +267,34 @@ tip:
 
 #### 6. สำนวนที่ใช้คำว่า have
 
+`I have(มี) ...`
+  
+`illness(โรคภัยไข้เจ็บ)`   
+
+เช่น
+1. I have a gead ache.
+2. I have a cold.
+3. I have a fever.
+
+`idea(ความคิด)`   
+
+เช่น
+1. I have an idea.
+2. I have a question.
+3. I have questions.
+4. I have something to ask.
+
+`I'm having(กำลังทาน) ...`
+
+`meals(มื้ออาหาร)` เช่น  I'm having `breakfast` now.   
+`food(อาหาร)` เช่น I'm having `fried rice` for dinner.  
+`drinks(เครื่องดื่ม)` เช่น I'm having `lemonade`.   
+
+`I'm having(กำลัง) ...`
+
+`bath(อาบน้ำ)` เช่น I'm having a `bath`.   
+`shower(อาบน้ำ)` เช่น I'm having a `shower`.   
+
 
 
 #### 7. Practice: has/have
