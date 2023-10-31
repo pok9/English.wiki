@@ -323,7 +323,7 @@ tip:
 `1.` Laura `can't` swim.   
 `2.` She `cannot(can't)` sing.   
 
-`เปลี่ยน ประโยคบอกเรา เป็น ประโยคปฏิเสธ`   
+`เปลี่ยน ประโยคบอกเล่า เป็น ประโยคปฏิเสธ`   
 `1.` I `can` see the moon tonight. `=>` I `can't` see the moon tonight.   
 `2.` They `can` play badminton.  `=>` They `can't` play badminton.    
 `3.` Dogs `can` eat chocolate. `=>` Dogs `can't` eat chocolate.   
