@@ -309,7 +309,7 @@ tip:
 
 `ตัวอย่างประโยค can:`   
 `1.` My younger sister `can` read books now.   
-`2.` My dog is smart(adj). He `can` stand on the chair.
+`2.` My dog is smart(adj). He `can` stand on the chair.   
 `3.` Patty `can` ride a bicycle.
 
 `Let's sum up!`   
