@@ -302,7 +302,7 @@ tip:
 -----
 
 ### **5. can**   
-#### 1. can (ประโยคยอกเล่า)
+#### 1. can (ประโยคบอกเล่า)
 
 `can(สามารถ)` คือกริยาช่วย สิ่งที่ตามหลัง `can` จะใช้ `v. infinitive` จะไม่เติม(s,es,ed,ing) ต่อท้ายเด็ดขาด    
 `can` สามารถใช้ไดทุกประธาน
@@ -310,14 +310,26 @@ tip:
 `ตัวอย่างประโยค can:`   
 `1.` My younger sister `can` read books now.   
 `2.` My dog is smart(adj). He `can` stand on the chair.
-`3.` Patty can ride a bicycle.
+`3.` Patty `can` ride a bicycle.
 
 `Let's sum up!`   
 `S(ประธาน) + can + v.infintive` เช่น I `can` run.
-    
 
+#### 2. can't, cannot (ประโยคปฏิเสธ)
 
-  
+`cannot(can't)` - ไม่สามารถ /...ไม่ได้ เป็นกริยาช่วย หลัง `can't` เป็น v. infinitive   
+
+`ตัวอย่างประโยค can:`   
+`1.` Laura `can't` swim.   
+`2.` She `cannot(can't)` sing.   
+
+`เปลี่ยน ประโยคบอกเรา เป็น ประโยคปฏิเสธ`   
+`1.` I `can` see the moon tonight. `=>` I `can't` see the moon tonight.   
+`2.` They `can` play badminton.  `=>` They `can't` play badminton.    
+`3.` Dogs `can` eat chocolate. `=>` Dogs `can't` eat chocolate.   
+
+`Let's sum up!` 
+`S(ประธาน) + cannot(can't) + v.infintive`
 
 
 
