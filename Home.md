@@ -331,6 +331,24 @@ tip:
 `Let's sum up!` 
 `S(ประธาน) + cannot(can't) + v.infintive`
 
+#### 3. Can + subject + v.inf? (ประโยคคำถาม)     
 
+`ประโยคคำถาม: ` Can + Subject + V.infitive        
+`ตอบ-ทำได้: ` Yes, subject + can. // แต่ถ้าถาม you ต้องตอบ i    
+`ตอบ-ทำไม่ได้: ` No, subject + cannot(can't).   
+
+`ตอบประโยคคำถาม: `    
+`Can` Roger run fast?
+Yes, he `can`.   
+No, he `cannot(can't)`.    
+
+`Change the "sentence" into an "interrogative sentence"(ประโยคคำถาม).`
+1. He `can` speak English well. => `Can` he speak English well ?.   
+2. Cats `can` drink goat milk. => `Can` cats drink goat milk ?.   
+
+`It's time to go`     
+`ถาม` `Can + s + v.inf ?`   
+`ตอบ` `Yes, s + can.` หรือ `No, s + cannot / can't`      
+       
 
 
