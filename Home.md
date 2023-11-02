@@ -349,6 +349,16 @@ No, he `cannot(can't)`.
 `It's time to go`     
 `ถาม` `Can + s + v.inf ?`   
 `ตอบ` `Yes, s + can.` หรือ `No, s + cannot / can't`      
+
+#### 4. Mix practice: "Can"   
+
+`Recap`
+`บอกเล่า` S + can + v.inf เช่น I can swim.       
+`ปฏิเสธ` S + cannot / can't + v.inf เช่น I can't swim.     
+`คำถาม` Can + s + v.inf ? เช่น Can you swim?    
+`ตอบ` Yes, s + can. เช่น Yes, I can. หรือ No, s + cannot / can't. เช่น No, I can't.      
+
+     
        
 
 
