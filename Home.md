@@ -352,7 +352,7 @@ No, he `cannot(can't)`.
 
 #### 4. Mix practice: "Can"   
 
-`Recap`
+`Recap`    
 `บอกเล่า` S + can + v.inf เช่น I can swim.       
 `ปฏิเสธ` S + cannot / can't + v.inf เช่น I can't swim.     
 `คำถาม` Can + s + v.inf ? เช่น Can you swim?    
