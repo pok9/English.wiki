@@ -358,6 +358,16 @@ No, he `cannot(can't)`.
 `คำถาม` Can + s + v.inf ? เช่น Can you swim?    
 `ตอบ` Yes, s + can. เช่น Yes, I can. หรือ No, s + cannot / can't. เช่น No, I can't.      
 
+
+### **6. Prepositions**   
+#### 1. Preposition of Place [Part 1]   
+
+Prepositions of Place คือ คำบุพบทบอกตำแหน่งของสิ่งต่างๆ     
+Prepositions(คำบุพบท) -> คำที่ใช้บอกตำแหน่ง ของสิ่งต่างๆ เช่น คน,สัตว์,สิ่งของ,สถานที่       
+`In(ใน)`       เช่น Your book is `in` my bag.    
+`On(บน)`       เช่น There is a glass `on` the table.    
+`Under(ใต้)`    เช่น Jimmy is sleeping `under` the tree.     
+`Around(รอบๆ)` เช่น My dog is running `around` the table.      
      
        
 
