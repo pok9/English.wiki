@@ -368,6 +368,12 @@ Prepositions(คำบุพบท) -> คำที่ใช้บอกตำ�
 `On(บน)`       เช่น There is a glass `on` the table.    
 `Under(ใต้)`    เช่น Jimmy is sleeping `under` the tree.     
 `Around(รอบๆ)` เช่น My dog is running `around` the table.      
+
+#### 2. Preposition of Place [Part 2]
+
+`In front of(ด้านหน้า)` เช่น Maya is standing `in front of` Katy.    
+`Behind(ด้านหลัง)` เช่น Katy is standing `behind` Maya.    
+`Between(ระหว่าง)` `between + คน/สิ่งของ + and + คน/สิ่งของ` เช่น The potato is `between` the coconut and the orange.   
      
        
 
