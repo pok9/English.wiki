@@ -374,6 +374,8 @@ Prepositions(คำบุพบท) -> คำที่ใช้บอกตำ�
 `In front of(ด้านหน้า)` เช่น Maya is standing `in front of` Katy.    
 `Behind(ด้านหลัง)` เช่น Katy is standing `behind` Maya.    
 `Between(ระหว่าง)` `between + คน/สิ่งของ + and + คน/สิ่งของ` เช่น The potato is `between` the coconut and the orange.   
+`Next to(ถัดจาก)` เช่น The hospital is `next to` the market.   
+`Beside(ข้างๆ)` เช่น The hospital is `beside` the market.   
      
        
 
