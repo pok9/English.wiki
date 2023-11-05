@@ -376,6 +376,20 @@ Prepositions(คำบุพบท) -> คำที่ใช้บอกตำ�
 `Between(ระหว่าง)` `between + คน/สิ่งของ + and + คน/สิ่งของ` เช่น The potato is `between` the coconut and the orange.   
 `Next to(ถัดจาก)` เช่น The hospital is `next to` the market.   
 `Beside(ข้างๆ)` เช่น The hospital is `beside` the market.   
+
+#### 3. Preposition of Time [Part 1]
+
+```
+In จ๋าบวก"เดือน"บวก"ปี"(x2)
+บวก"ฤดูกาล"ทีและก็"ช่วงเวลา"
+```
+`In` + `เดือน` เช่น In March, In April, In May    
+`In` + `ปี` เช่น In 2012, In 1999 `trip` สำหรับปีหลังจาก 2000: ปี 2000 จะอ่านว่า "Two thousand" สำหรับปีก่อน 2000: ปี 1990 จะอ่านว่า "Nineteen ninety"   
+`In` + `ฤดูกาล` เช่น In summer, In winter    
+`In` + `ช่วงเวลาของวัน` เช่น In the morning, In the afternoon, In the evening // ต้องมี the ด้วย   
+
+
+
      
        
 
