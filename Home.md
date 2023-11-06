@@ -393,16 +393,16 @@ In จ๋าบวก"เดือน"บวก"ปี"(x2)
 #### 3. Preposition of Time [Part 2]
 
 ```
-Onจ๋าบวกวันต่างๆ(x2)
-ถ้ามีวันที่บ้างเราก็ต้องใช้On
+On จ๋าบวก"วันต่างๆ"(x2)
+ถ้ามี"วันที่"บ้างเราก็ต้องใช้On
 ```
 `On` + `วัน` เช่น On Monday, On Tuesday    
 `On` + `วันสำคัญเช่น` เช่น On Christmas Day, On New Year's Day, On my birthday    
 `On` + `วันที่` เช่น On July 16th, On April 13 th //มีเดือน หรือ ปี แต่ถ้ามีวันที่อยู่ด้วย เราต้องใช้ On   
 
 ```
-At จ๋าดูหน้าปัดนาฬิกา(x2)
-At noon/night หนาเราก็ต้องใช้ At
+At จ๋าดู"หน้าปัดนาฬิกา"(x2)
+At "noon/night" หนาเราก็ต้องใช้ At
 ```
 `At` + `เวลาบนหน้าปัดนาฬิกา` เช่น At 7 o'clock, At 8.30 a.m.    
 `At` + `เวลาที่เจาะจง` เช่น At noon, At night, At midnight   
