@@ -390,7 +390,7 @@ In จ๋าบวก"เดือน"บวก"ปี"(x2)
 `In` + `ฤดูกาล` เช่น In summer, In winter    
 `In` + `ช่วงเวลาของวัน` เช่น In the morning, In the afternoon, In the evening // ต้องมี the ด้วย   
 
-#### 3. Preposition of Time [Part 2]
+#### 4. Preposition of Time [Part 2]
 
 ```
 On จ๋าบวก"วันต่างๆ"(x2)
@@ -407,6 +407,9 @@ At "noon/night" หนาเราก็ต้องใช้ At
 `At` + `เวลาบนหน้าปัดนาฬิกา` เช่น At 7 o'clock, At 8.30 a.m.    
 `At` + `เวลาที่เจาะจง` เช่น At noon, At night, At midnight   
 
+#### 5. Practice: Prepositions
+
+-----
      
        
 
