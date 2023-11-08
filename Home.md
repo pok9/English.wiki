@@ -415,22 +415,22 @@ At "noon/night" หนาเราก็ต้องใช้ At
 #### 1. What are question words?     
 `Wh-question Words(คำที่ไว้ขึ้นต้นประโยคเพื่อใช้ถามคำถาม)`     
 1. What(อะไร)   
-`What:` `What`'s your name?   
+`ถาม:` `What`'s your name?   
 `ตอบ:` I'm Pok.   
 2. When(เมื่อไหร่)   
-`When:` `When` do you go to school?   
+`ถาม:` `When` do you go to school?   
 `ตอบ:` I go to school at 8 a.m.  
 3. Where(ที่ไหน)   
-`Where:` `Where` do you live?    
+`ถาม:` `Where` do you live?    
 `ตอบ:` I live in Bangkok.        
 4. Why(ทำไม)   
-`Why:` `Why` is he laughing?   
+`ถาม:` `Why` is he laughing?   
 `ตอบ:` He is watching a funny movie.  
 5. Who(ใคร)    
-`Who:` `Who` is in the classroom?   
+`ถาม:` `Who` is in the classroom?   
 `ตอบ:` Judy is in the classroom.   
 6. Whose(ของใคร)      
-`Whose:` `Whose` bag is this?   
+`ถาม:` `Whose` bag is this?   
 `ตอบ:` It is Tony's.   
 
        
