@@ -301,7 +301,7 @@ tip:
 
 -----
 
-### **5. can**   
+### **6. can**   
 #### 1. can (ประโยคบอกเล่า)
 
 `can(สามารถ)` คือกริยาช่วย สิ่งที่ตามหลัง `can` จะใช้ `v. infinitive` จะไม่เติม(s,es,ed,ing) ต่อท้ายเด็ดขาด    
@@ -359,7 +359,7 @@ No, he `cannot(can't)`.
 `ตอบ` Yes, s + can. เช่น Yes, I can. หรือ No, s + cannot / can't. เช่น No, I can't.      
 
 
-### **6. Prepositions**   
+### **7. Prepositions (คำบุพบท)**   
 #### 1. Preposition of Place [Part 1]   
 
 Prepositions of Place คือ คำบุพบทบอกตำแหน่งของสิ่งต่างๆ     
@@ -412,8 +412,27 @@ At "noon/night" หนาเราก็ต้องใช้ At
 -----
 
 ### **8. Question Words**   
-#### 1. What are question words?  
-     
+#### 1. What are question words?     
+`Wh-question Words(คำที่ไว้ขึ้นต้นประโยคเพื่อใช้ถามคำถาม)`     
+1. What(อะไร)   
+`What:` `What`'s your name?   
+`ตอบ:` I'm Pok.   
+2. When(เมื่อไหร่)   
+`When:` `When` do you go to school?   
+`ตอบ:` I go to school at 8 a.m.  
+3. Where(ที่ไหน)   
+`Where:` `Where` do you live?    
+`ตอบ:` I live in Bangkok.        
+4. Why(ทำไม)   
+`Why:` `Why` is he laughing?   
+`ตอบ:` He is watching a funny movie.  
+5. Who(ใคร)    
+`Who:` `Who` is in the classroom?   
+`ตอบ:` Judy is in the classroom.   
+6. Whose(ของใคร)      
+`Whose:` `Whose` bag is this?   
+`ตอบ:` It is Tony's.   
+
        
 
 
