@@ -433,6 +433,16 @@ At "noon/night" หนาเราก็ต้องใช้ At
 `ถาม:` `Whose` bag is this?   
 `ตอบ:` It is Tony's.   
 
+#### 2. What?     
+`What(อะไร)`    
+`What.....?`   
+`ถาม:` `What` is on the table?   
+`ตอบ:` An apple is on the table. , It's an apple. , An apple.   
+`ถาม:` `What` is Johnny doing?    
+`ตอบ:` He is reading a book.   
+`ถาม:` `What` do you usually have for breakfast?    
+`ตอบ:` I have a sandwich and milk. , A sandwich and milk.
+
        
 
 
