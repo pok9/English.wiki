@@ -443,6 +443,22 @@ At "noon/night" หนาเราก็ต้องใช้ At
 `ถาม:` `What` do you usually have for breakfast?    
 `ตอบ:` I have a sandwich and milk. , A sandwich and milk.
 
+#### 3. Where?  
+`Where(ที่ไหน)`    
+`Where.....?`    
+
+* ถามสถานที่/ตำแหน่ง   
+
+`ถาม:` `Where` is my key?   
+`ตอบ:` It is under the table. , Under the table.   
+`ถาม:` `Where` are(กริยาช่วย) you(ประธาน) going(กริยาหลัก)?    
+`ตอบ:` I am going to the cafe. , To the cafe.   
+`ถาม:` `Where` does(กริยาช่วย) he(ประธาน) live(กริยาหลัก)?
+`ตอบ:` He lives on Tha Phae Road.   
+`ถาม:` `Where` do you like to go?
+`ตอบ:` I like to go to the park. , The park.
+   
+
        
 
 
