@@ -472,8 +472,8 @@ At "noon/night" หนาเราก็ต้องใช้ At
 `ถาม:` `When` will we have a party?    
 `ตอบ:` We will have a party next Monday. หรือ Next Monday.   
 `ถาม:` `When` does(กริยาช่วย) Brian leave his house for school?     
-`ตอบ:` He leaves his house in the morning. หรือ In the morning.
-`ถาม:` `When` are you going on holiday?   
+`ตอบ:` He leaves his house in the morning. หรือ In the morning.     
+`ถาม:` `When` are you going on holiday?         
 `ตอบ:` Next week. หรือ Next month. หรือ Tomorrow.     
       
 
