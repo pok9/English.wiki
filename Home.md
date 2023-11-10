@@ -437,11 +437,11 @@ At "noon/night" หนาเราก็ต้องใช้ At
 `What(อะไร)`    
 `What.....?`   
 `ถาม:` `What` is on the table?   
-`ตอบ:` An apple is on the table. , It's an apple. , An apple.   
+`ตอบ:` An apple is on the table. หรือ It's an apple. หรือ An apple.   
 `ถาม:` `What` is Johnny doing?    
 `ตอบ:` He is reading a book.   
 `ถาม:` `What` do you usually have for breakfast?    
-`ตอบ:` I have a sandwich and milk. , A sandwich and milk.
+`ตอบ:` I have a sandwich and milk. หรือ A sandwich and milk.
 
 #### 3. Where?  
 `Where(ที่ไหน)`    
@@ -450,15 +450,30 @@ At "noon/night" หนาเราก็ต้องใช้ At
 * ถามสถานที่/ตำแหน่ง   
 
 `ถาม:` `Where` is my key?   
-`ตอบ:` It is under the table. , Under the table.   
+`ตอบ:` It is under the table. หรือ Under the table.   
 `ถาม:` `Where` are(กริยาช่วย) you(ประธาน) going(กริยาหลัก)?    
-`ตอบ:` I am going to the cafe. , To the cafe.   
+`ตอบ:` I am going to the cafe. หรือ To the cafe.   
 `ถาม:` `Where` does(กริยาช่วย) he(ประธาน) live(กริยาหลัก)?
 `ตอบ:` He lives on Tha Phae Road.   
 `ถาม:` `Where` do you like to go?
-`ตอบ:` I like to go to the park. , The park.
+`ตอบ:` I like to go to the park. หรือ The park.
 
 #### 4. When?  
+`When(เมื่อไหร่)`
+
+`ถาม:` `When` is(กริยา) your birthday?     
+`ตอบ:` My birthday is on February 1st. // `February 1st` อ่านว่า `February the first` หรือ `The first of February`     
+`ถาม:` `When` will(กริยาช่วย) Janine(ประธาน) come(กริยาหลัก)?       
+`ตอบ:` She will come in 10 minutes. หรือ In 10 minutes.    
+`ถาม:` `When` does the supermarket close?    
+`ตอบ:` It closes at 8 p.m. หรือ At 8 p.m.   
+`ถาม:` `When` will we have a party?    
+`ตอบ:` We will have a party next Monday. หรือ Next Monday.   
+`ถาม:` `When` does(กริยาช่วย) Brian leave his house for school?     
+`ตอบ:` He leaves his house in the morning. หรือ In the morning.
+`ถาม:` `When` are you going on holiday?   
+`ตอบ:` Next week. หรือ Next month. หรือ Tomorrow.     
+      
 
 
        
