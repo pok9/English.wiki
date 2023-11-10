@@ -461,6 +461,8 @@ At "noon/night" หนาเราก็ต้องใช้ At
 #### 4. When?  
 `When(เมื่อไหร่)`
 
+* ถามเกี่ยวกับเวลา  
+
 `ถาม:` `When` is(กริยา) your birthday?     
 `ตอบ:` My birthday is on February 1st. // `February 1st` อ่านว่า `February the first` หรือ `The first of February`     
 `ถาม:` `When` will(กริยาช่วย) Janine(ประธาน) come(กริยาหลัก)?       
