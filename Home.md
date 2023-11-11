@@ -476,7 +476,23 @@ At "noon/night" หนาเราก็ต้องใช้ At
 `ถาม:` `When` are you going on holiday?         
 `ตอบ:` Next week. หรือ Next month. หรือ Tomorrow.     
       
+#### 5. Who? Whose?   
+`Who(ใคร)`   
 
+`ถาม:` `Who` is in the classroom? หรือย่อแบบนี้ `Who's` in the classroom?     
+`ตอบ:` Tony is in the clasroom. หรือ Tony.   
+`ถาม:` `Who` are(กริยาช่วย) you(ประธาน) talking(กริยาหลัก) with?    
+`ตอบ:` I'm talking with my mom. หรือ My mom.    
+`ถาม:` `Who` is singing in the room?   
+`ตอบ:` Susie is singing is the room.    
+
+`Whose(ของใคร)`   
+`ถาม:` `Whose` backpack(คำนาม) is this?     
+`ตอบ:` It's Sarah's.    
+`ถาม:` `Whose` glasses are these?    
+`ตอบ:` They are Angie's.     
+`ถาม:` `Whose` notebook is this?   
+`ตอบ:` It's Liam's.   
 
        
 
