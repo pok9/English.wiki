@@ -487,6 +487,7 @@ At "noon/night" หนาเราก็ต้องใช้ At
 `ตอบ:` Susie is singing is the room.    
 
 `Whose(ของใคร)`   
+`Whose...(+n เอกพนน์ หรือ +n พหูพจน์)..?`   
 `ถาม:` `Whose` backpack(คำนาม) is this?     
 `ตอบ:` It's Sarah's.    
 `ถาม:` `Whose` glasses are these?    
