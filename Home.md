@@ -498,14 +498,18 @@ At "noon/night" หนาเราก็ต้องใช้ At
 #### 6. Why?   
 `Why(ทำไม)`   
 
-`ถาม:` `Why`
-`ตอบ:`
-`ถาม:` `Why`
-`ตอบ:`
-`ถาม:` `Why`
-`ตอบ:`
-`ถาม:` `Why`
-`ตอบ:`
+`Why.....?`
+
+`ถาม:` `Why` is(v.to be) Patrick sad(adj)?    
+`ตอบ:` He is sad because(เพราะว่า) he lost(ทำหาย) his pencil case. หรือ He lost his pencil case.    
+`ถาม:` `Why` is(v.to be) Emma absent(ไม่มา)(adj) today?     
+`ตอบ:` She is absent today because she is sick. หรือ She is sick.   
+`ถาม:` `Why` do(กริยาช่วย) you like(กริยาหลัก) football?   
+`ตอบ:` I like football because it is fun(adj สนุกสนาน). หรือ It is fun.   
+`ถาม:` `Why` is(กริยาช่วย) she(ประธาน) smiling(กริยาหลัก)?   
+`ตอบ:` She is happy.   
+`ถาม:` `Why` is Jane laughing?   
+`ตอบ:` She is watching cartoons.   
 
 
 
