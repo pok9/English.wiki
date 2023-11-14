@@ -511,5 +511,25 @@ At "noon/night" หนาเราก็ต้องใช้ At
 `ถาม:` `Why` is Jane laughing?   
 `ตอบ:` She is watching cartoons.   
 
+### **9. Present Continuous**     
+#### 1. ประโยคบอกเล่า Present Continuous   
+
+Present Continuous ประโยคที่แสดงถึงสิ่งที่กำลังทำอยู่ในปัจจุบัน
+
+| ประธาน                  | กริยาช่วย | กริยา (V.ing) |
+|--------------------------|-------------|---------------|
+| I                        | am          | V.ing |
+| He/She/It (ประธานเอกพจน์)  | is          | V.ing |
+| You/We/They (ประธานพหูพจน์) | are         | V.ing |
+
+Ken(คือ He) `is` reading a book now(ตอนนี้).   
+The women `are` taking a photo 'at the moment(ในขณะนี้)'.   
+I `am` watching television.   
+Ellen `is` driving her car now.   
+I `am` running right now.   
+It `is` snowing at the moment.   
+
+จุดสังเกต: ถ้าเห็นคำบอกว่าเวลา มักจะเป็น Present Continuous เช่น Now, Right now, At present, At the moment   
+ 
 
 
