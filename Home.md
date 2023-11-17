@@ -601,4 +601,38 @@ Present Continuous - รูปประโยคปฏิเสธแสดง�
 
 ---
 
-#### 4. ประโยคปฎิเสธ Present Continuous
+#### 4. ประโยคคำถาม Present Continuous   
+
+`ถาม:` `Is she doing` housework(งานบ้าน)?   
+`ตอบ:` No, she is not. She is drinking coffee.   
+`ถาม:` `Are you studying` English?   
+`ตอบ:` Yes, I am.   
+
+`is/am/are + ประธาน + v.ing ?` // ต้องการคำตอบเป็น Yes/No    
+
+| Subject                 | v.to be |
+|-------------------------|----------------|
+| I                       | am |
+| He/She/It/ประธานเอกพจน์   | is |
+| You/We/They/ประธานพหูพจน์ | are |
+
+* การตอบคำถาม
+
+`ตอบรับ: ` Yes, s + is/am/are.   
+`ปฏิเสธ: ` No, s + is/am/are not.    
+
+`ถาม:` Are they reading a bedtime story?    
+`ตอบรับ: ` Yes, they are.    
+`ปฏิเสธ: ` No, they are not.   
+
+* กำลังทำอะไรอยู่   
+
+`What + is/am/are + ประธาน + doing?`    
+
+`ถาม: ` What are the children doing ?   
+`ตอบ: ` They are gardening.   
+
+      
+
+
+
