@@ -608,6 +608,8 @@ Present Continuous - รูปประโยคปฏิเสธแสดง�
 `ถาม:` `Are you studying` English?   
 `ตอบ:` Yes, I am.   
 
+* รูปคำถาม     
+
 `is/am/are + ประธาน + v.ing ?` // ต้องการคำตอบเป็น Yes/No    
 
 | Subject                 | v.to be |
