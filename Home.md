@@ -530,7 +530,7 @@ Ellen `is` driving her car now.
 I `am` running right now.   
 It `is` snowing at the moment.   
 
-จุดสังเกต: ถ้าเห็นคำบอกว่าเวลา มักจะเป็น Present Continuous เช่น Now, Right now, At present, At the moment   
+จุดสังเกต: ถ้าเห็นคำบอกว่าเวลา มักจะเป็น Present Continuous เช่น Now, Right now, At present(ในปัจจุบัน), At the moment   
 
 #### 2. การเติม v.ing     
 
