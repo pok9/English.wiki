@@ -634,6 +634,10 @@ Present Continuous - รูปประโยคปฏิเสธแสดง�
 `ถาม: ` What are the children doing ?   
 `ตอบ: ` They are gardening.   
 
+#### 5. Practice - Present Continuous   
+
+----  
+
       
 
 
