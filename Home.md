@@ -583,7 +583,7 @@ Present Continuous - รูปประโยคปฏิเสธแสดง�
 | He/She/It/Single Noun   | is not / isn't |
 | You/We/They/Plural Noun | are not / aren't |
 
-### Singular Subjects
+##### Singular Subjects
 
 - **I**  
   Use "am not" or "I'm not."  
@@ -593,10 +593,12 @@ Present Continuous - รูปประโยคปฏิเสธแสดง�
   Use "is not" or "isn't."  
   Example: _She is not walking._
 
-### Plural Subjects
+##### Plural Subjects
 
 - **You/We/They or Any Plural Noun**  
   Use "are not" or "aren't."  
   Example: _They are not playing._
 
 ---
+
+#### 4. ประโยคปฎิเสธ Present Continuous
